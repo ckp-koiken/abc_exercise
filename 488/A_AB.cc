@@ -21,4 +21,12 @@ int main() {
   cout << "No" << endl;
   return 0;
 
+  // another answer
+  // Uの1文字目がSに含まれ、かつUの2文字目がTに含まれるかどうかを判定するのでも良い
+  // if (S.find(U[0]) != string::npos && T.find(U[1]) != string::npos) {
+  //   cout << "Yes" << endl;
+  // } else {
+  //   cout << "No" << endl;
+  // }
+
 }
